@@ -44,6 +44,7 @@
 .hour-time {
   font-size: 11px;
   color: var(--color-muted);
+  white-space: nowrap;   /* NEW: "7 PM" always stays on one line */
 }
 
 .hour-temp {
@@ -65,4 +66,13 @@
   align-items: center;
   gap: 7px;
   margin-top: auto;
+}
+
+/* NEW: on screens 480px or smaller (phones), swipe the hours sideways */
+@media (max-width: 480px) {
+  .hourly-list {
+    grid-template-columns: repeat(8, 64px);
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
 }

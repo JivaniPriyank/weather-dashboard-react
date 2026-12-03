@@ -91,3 +91,17 @@ body {
   color: var(--color-ink);
   -webkit-font-smoothing: antialiased;
 }
+
+/* ===== Responsive: smaller page cushions on smaller screens ===== */
+@media (max-width: 1024px) {
+  :root {
+    --page-gutter: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --page-gutter: 16px;
+    --section-gap: 20px;
+  }
+}

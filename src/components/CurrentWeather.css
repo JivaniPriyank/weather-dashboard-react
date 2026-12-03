@@ -144,3 +144,51 @@
   font-size: 12px;
   line-height: 1.5;
 }
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .current-weather {
+    height: auto;           /* grow with the content instead of a fixed 336px */
+    min-height: 336px;
+    gap: 32px;
+  }
+
+  .weather-bottom {
+    flex-direction: column; /* stats on top, outlook below */
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .outlook {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .current-weather {
+    padding: 24px;
+  }
+
+  .weather-top {
+    flex-direction: column; /* Save button goes under the temperature */
+    gap: 16px;
+  }
+
+  .temperature {
+    font-size: 72px;
+  }
+
+  .temperature-row {
+    gap: 14px;
+  }
+
+  .observations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;   /* 2 × 2 boxes instead of 1 long row */
+    gap: 20px;
+    width: 100%;
+  }
+
+  .outlook-title {
+    font-size: 26px;
+  }
+}

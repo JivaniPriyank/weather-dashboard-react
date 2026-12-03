@@ -7,6 +7,45 @@
   padding: 0 max(var(--page-gutter), calc((100% - var(--content-width)) / 2));
   border-bottom: 1px solid var(--color-border);
 }
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .nav-links {
+    display: none;        /* the 3 links are pretend for now → hide them to make room */
+  }
+
+  .search-form {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    flex-wrap: wrap;      /* allow a second line */
+    row-gap: 12px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .location-controls {
+    width: 100%;          /* search + buttons get their own full line */
+  }
+
+  .search-form {
+    flex: 1;
+    width: auto;
+  }
+
+  .shortcut {
+    display: none;        /* ⌘ K means nothing on a phone */
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-name {
+    font-size: 26px;
+  }
+}
 
 .brand {
   display: flex;

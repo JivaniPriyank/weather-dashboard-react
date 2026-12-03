@@ -22,7 +22,24 @@
   line-height: 1.05;
   color: var(--color-ink);
 }
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .location-header {
+    flex-direction: column;     /* city on top, date below */
+    align-items: flex-start;
+    gap: 12px;
+  }
 
+  .local-time {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .city {
+    font-size: 38px;
+  }
+}
 .local-time {
   display: flex;
   flex-direction: column;

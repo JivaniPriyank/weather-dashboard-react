@@ -25,6 +25,6 @@
 /* On screens 1024px or smaller: one card under the other */
 @media (max-width: 1024px) {
   .forecasts {
-    grid-template-columns: 1fr;
+     grid-template-columns: minmax(0, 1fr);
   }
 }

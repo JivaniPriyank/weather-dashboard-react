@@ -111,22 +111,22 @@
 .observations {
   display: flex;
   gap: 30px;
-}
 
-.observation {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
 }
 
 .observation-label {
   gap: 6px;
 }
 
+/* Icons never get squeezed, even when space is tight */
+.weather-label svg,
+.observation-label svg {
+  flex-shrink: 0;
+}
+
 .observation-value {
   font-size: 17px;
 }
-
 .outlook {
   width: 340px;
   display: flex;

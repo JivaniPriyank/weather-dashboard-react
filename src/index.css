@@ -79,8 +79,10 @@ h6 {
   --page-max: 1440px;
 
   /* Interaction */
+    /* Interaction */
   --focus-ring: 0 0 0 3px rgba(66, 125, 159, 0.22);
   --transition-fast: 0.2s ease;
+  --transition-slow: 0.6s ease;
 }
 
 /* ===== Base styles for the whole website ===== */
@@ -103,5 +105,16 @@ body {
   :root {
     --page-gutter: 16px;
     --section-gap: 20px;
+  }
+}
+
+/* People who asked their computer for less motion get no animations */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

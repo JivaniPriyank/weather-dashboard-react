@@ -6,6 +6,12 @@
   background: var(--color-white);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast); 
+}
+
+.hourly-forecast:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(36, 62, 80, 0.08);
 }
 
 .hourly-heading {
